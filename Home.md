@@ -12,19 +12,23 @@ I like emoji. so i prefer that every commit has an expressive emoji. depensing o
 
 ### List of Emojis
 
-🔨 Add New staff
+🔨  Add New staff
 
-📦 New Package
+📦  New Package
+
+👌  Improve performance
+
+🤖  Test new features
 
 🐛  Fix Bugs
 
-🚿 Clean Code
+🚿  Clean Code
 
-⌚ Improve execution time
+⌚  Improve execution time
 
-👨🏻‍🏭 Make advance
+👨🏻‍🏭  Make advance
 
-📖 Documentation
+📖  Documentation
 
 Other Emojis :
 [https://fr.piliapp.com/emoji/list/](https://fr.piliapp.com/emoji/list/)
