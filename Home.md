@@ -23,3 +23,8 @@ I like emoji. so i prefer that every commit has an expressive emoji. depensing o
 ⌚ Improve execution time
 
 👨🏻‍🏭 Make advance
+
+📖 Documentation
+
+Other Emojis :
+[https://fr.piliapp.com/emoji/list/](https://fr.piliapp.com/emoji/list/)
