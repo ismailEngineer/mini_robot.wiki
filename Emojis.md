@@ -1,13 +1,22 @@
+## Description
 
-🔨 _**Add New staff**_
+I like emoji. so i prefer that every commit has an expressive emoji. depensing on your commit choose an emoji and put your commit message.
 
-🛠  _**Fix Bugs**_
+## List of Emojis
 
-🚿 _**Clean Code**_
+🔨 Add New staff
 
-⌚ _**Improve execution time**_
+📦 New Package
 
-👨🏻‍🏭 _**Make advance**_
+🐛  Fix Bugs
+
+🚿 Clean Code
+
+⌚ Improve execution time
+
+👨🏻‍🏭 Make advance
+
+📖 Documentation
 
 Other Emojis :
 [https://fr.piliapp.com/emoji/list/](https://fr.piliapp.com/emoji/list/)
